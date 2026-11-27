@@ -56,16 +56,16 @@ export const SPECIMENS = [
     size: 'about 80 to 120 nm across', genome: 'Single-stranded RNA in 8 separate segments', shape: 'Round particle covered in two kinds of spike', envelope: 'Yes',
     intro: 'A round envelope covered in two kinds of spike: many rod-shaped hemagglutinins and fewer mushroom-shaped neuraminidases. Inside, the genome is split into eight separate RNA pieces.',
     parts: [
-      { name: 'Hemagglutinin (HA)', color: C.spike, fn: 'The most common spike. HA sticks to sugars on cells lining the nose, throat and lungs, then helps the virus fuse its way in. It is the "H" in names like H1N1, and the main reason flu vaccines are updated.' },
+      { name: 'Hemagglutinin (HA)', color: C.spike, fn: 'The most common spike. HA sticks to sugars on cells lining the nose, throat and lungs, then helps the virus fuse its way in. It is the "H" in names like H1N1, and the main target of flu vaccines, which are updated as it changes.' },
       { name: 'Neuraminidase (NA)', color: C.spike2, fn: 'A mushroom-shaped enzyme with a square head that snips those same sugars so newly made viruses can leave the cell instead of sticking to it. It is the "N" in H1N1, and drugs such as oseltamivir block it.' },
       { name: 'Envelope and M1 matrix', color: C.envelope, fn: 'A fatty outer membrane with a layer of M1 protein just underneath. Together they give the particle its shape and hold the genome pieces in place as the virus buds out.' },
-      { name: 'Eight RNA segments', color: C.genome, fn: 'Each of the eight genome pieces is wrapped in NP protein and has its own copying enzyme. When two flu strains infect the same cell, they can swap pieces, which is how new pandemic strains can appear.' },
+      { name: 'Eight RNA segments', color: C.genome, fn: 'Each of the eight genome pieces is coated in NP protein and carries its own polymerase, the enzyme that copies it. When two flu A strains infect the same cell they can swap pieces (reassortment), which is how past pandemic strains arose.' },
     ],
     illness: {
       disease: 'Influenza', alt: 'seasonal flu',
       spread: 'Spreads easily through droplets and small particles when people cough or sneeze, and through hands that touch contaminated surfaces and then the face.',
       symptoms: ['Sudden fever', 'Cough, usually dry', 'Headache', 'Muscle and joint pain', 'Feeling very unwell and tired', 'Sore throat and runny nose'],
-      complications: ['Pneumonia, from the virus itself or a bacterial infection on top', 'Worsening of asthma, heart disease or other long-term conditions', 'Sepsis', 'Higher risk for young children, older adults, pregnant women and people with chronic illness'],
+      complications: ['Pneumonia, from the virus itself or a bacterial infection on top', 'Worsening of asthma, heart disease or other long-term conditions', 'Sepsis', 'Inflammation of the heart, brain or muscles (rare)'],
       sources: [
         { org: 'WHO', title: 'Influenza (seasonal) fact sheet', url: 'https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)' },
         { org: 'CDC', title: 'Signs and symptoms of flu', url: 'https://www.cdc.gov/flu/signs-symptoms/index.html' },
